@@ -1,0 +1,26 @@
+# Xcode
+#
+# gitignore contributors: goldin2008, bclubb
+
+## User settings
+**/xcuserdata/
+*.xcuserdata
+
+## XCode 8 + 9 Auto-Generated files
+*.moved-aside
+*.xcuserstate
+
+## Build results
+build/
+DerivedData/
+
+# OS X
+#
+.DS_Store
+**/DS_Store
+
+# Temp files
+temp_code/
+
+# Agent/Local workspace tools
+.kilo/
